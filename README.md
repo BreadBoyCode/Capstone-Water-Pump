@@ -1,4 +1,1 @@
-Start of the main Simulink file. So far, there is a pv cell block to model the solar panel, V and I sensors, which track pv and input to a matlab function block, which will contain the MPPT code. This code will be adapted to whichever microcontroller we use in the physical circuit. The output will be a PWM signal, which controls a buck converter between the solar panel and battery.  
-Commit 2: Added a bunch of stuff. I think the general high-level layout of the charging circuit is there but not certain. See the annotations within Simulink file. If you make changes to this file, please either make them on a separate copy and push that copy when done (ideal, I think) or make a new branch to push to.
-
-Final Commit: Most recently updated files are in the "Final" branch. This one works with variable wattage systems as long as the MPPT values are updated to match the new system.
+Most recently updated files are in this branch. This one has the pump in place and works with variable wattage systems as long as the MPPT values are updated to match the new system. Base model of simulation came from "c_sims" branch.
